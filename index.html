@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr-be">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PowerClem | Terminal</title>
+
+    <script src="./scripts/main.js" defer></script>
+    <link rel="stylesheet" href="./styles/main.css">
+</head>
+
+<body>
+    
+    <header class="copyright_name">
+        <p class="terminal_name">PowerClem 26.6</p>
+        <p class="terminal_copyright">&#169; Clémentine Dewerchin. Tous droits réservés.</p>
+    </header>
+
+    <main class="terminal">
+        <div class="column">
+            <div class="display_area row">
+                <span class="local">Clem@LAPTOT</span> <span class="local_2">MINGW64</span> <span class="char">~</span>
+            </div>
+            <form id="terminal_form">
+                <div id="terminal_output"></div>
+                <div class="input_line">
+                    <span class="prompt">$</span> <input id="terminal_input" type="text">
+                </div>
+            </form>
+        </div>
+    </main>
+
+</body>
+</html>
